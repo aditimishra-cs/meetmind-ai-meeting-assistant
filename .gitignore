@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+venv/
+.venv/
+env/
+
+database/*.db
+audio/recordings/*
+!audio/recordings/.gitkeep
+
+.DS_Store
+.vscode/
+.idea/
